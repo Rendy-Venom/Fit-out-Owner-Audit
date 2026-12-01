@@ -1,1 +1,7 @@
-
+{
+  "name": "fit-out-owner-audit",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Dashboard Monitoring Interior",
+  "dependencies": {}
+}
